@@ -1,0 +1,99 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Silver Cascade",
+    "slug": "silver-cascade",
+    "genre": "arcade",
+    "seed": 682714228,
+    "os_target": "windows",
+    "edition": "python-desktop",
+    "language": "python",
+    "components": {
+      "hazard": {
+        "slot": "hazard",
+        "id": "falling_debris",
+        "name": "Falling Debris",
+        "desc": "Top-down vertical rain of hazards"
+      },
+      "movement": {
+        "slot": "movement",
+        "id": "grid_step",
+        "name": "Grid Stepper",
+        "desc": "Discrete 4-way tile movement"
+      },
+      "rules": {
+        "slot": "rules",
+        "id": "wave_clear",
+        "name": "Wave Clear",
+        "desc": "Eliminate all targets in every wave",
+        "extra": {
+          "controls": "Arrow keys or W A S D to move. The game moves when you do, and also ticks on its own.",
+          "intro": "Clear every diamond in each wave."
+        }
+      },
+      "style": {
+        "slot": "style",
+        "id": "neon",
+        "name": "Neon Glow",
+        "desc": "Glowing vector shapes on a dark board",
+        "extra": {
+          "font": "ui-monospace, \"SF Mono\", Menlo, Consolas, monospace",
+          "frame": "solid",
+          "radius": "10px"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "ocean_pulse",
+        "name": "Ocean Pulse",
+        "desc": "Sky blue on deep navy, calm sine-wave sound",
+        "extra": {
+          "accent": "#38BDF8",
+          "bg": "#06182B",
+          "danger": "#FB7185",
+          "root": "146.83",
+          "scale": "0, 2, 4, 7, 9",
+          "tempo": "96",
+          "text": "#DFF3FF",
+          "wave": "Sine"
+        }
+      }
+    },
+    "params": {
+      "escalation": 8,
+      "goal": 34,
+      "hazards": 4,
+      "height": 11,
+      "hue_shift": 11,
+      "lanes": 4,
+      "max_speed": 3,
+      "penalty": 5,
+      "spark_period": 3,
+      "targets": 6,
+      "tick_ms": 487,
+      "tone_shift": -1,
+      "turn_limit": 84,
+      "waves": 6,
+      "width": 15
+    },
+    "description": "Silver Cascade is a arcade game with Grid Stepper movement, Falling Debris as hazards and Wave Clear rules. It gets harder as you play, keeps your best score and has sound synthesized in code. Python, native desktop window (tkinter); covered by tests, no extra dependencies."
+  },
+  "fingerprint": "77a3abed6db752676048ad6634f2a0a9e325aa5e50dbdda58f84d1b8ecf2087a",
+  "files": [
+    "pyproject.toml",
+    "main.py",
+    "silver_cascade/__init__.py",
+    "silver_cascade/__main__.py",
+    "silver_cascade/base.py",
+    "silver_cascade/game.py",
+    "silver_cascade/audio.py",
+    "silver_cascade/ui.py",
+    "tests/test_game.py",
+    "README.md",
+    ".gitignore",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
